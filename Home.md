@@ -1,0 +1,1 @@
+Pro správný chod aplikace je potřeba knihovny [JFoenix](http://www.jfoenix.com/)
